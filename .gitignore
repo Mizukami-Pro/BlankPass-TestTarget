@@ -10,3 +10,5 @@ release-signing/
 *.jks
 *.keystore
 *.p12
+# Release binaries
+dist/*.apk
