@@ -8,6 +8,8 @@
 
 > 截图来自 Android 8.1 模拟器，显示的是模拟器原始值；不含真实手机的身份信息。
 
+作者：**水上优择** · [Coolapk](https://www.coolapk.com/u/3814272) · [GitHub](https://github.com/Mizukami-Pro)
+
 ## 检测内容
 
 - Android ID

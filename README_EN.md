@@ -8,6 +8,8 @@ A companion device-information verifier for [Blank Pass / 空白通行证](https
 
 > The screenshots show raw values from an Android 8.1 emulator. They do not contain real phone identifiers.
 
+Author: **水上优择** · [Coolapk](https://www.coolapk.com/u/3814272) · [GitHub](https://github.com/Mizukami-Pro)
+
 ## What it reads
 
 - Android ID
