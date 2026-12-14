@@ -12,3 +12,6 @@ release-signing/
 *.p12
 # Release binaries
 dist/*.apk
+
+# Local release artifacts
+artifacts/
