@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">空白通行证检测器</string>
+    <string name="report_hint">未加入 Blank Pass 作用域时显示设备原值；加入作用域并重启目标应用后，可核对模块下发的虚拟身份。</string>
+    <string name="action_refresh">重新采集</string>
+    <string name="action_copy">复制报告</string>
+    <string name="copied">报告已复制</string>
+    <string name="report_clip_label">空白通行证检测报告</string>
+</resources>

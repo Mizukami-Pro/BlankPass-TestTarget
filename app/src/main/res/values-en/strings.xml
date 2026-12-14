@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Blank Pass Test Target</string>
+    <string name="report_hint">Shows raw device values when the app is outside the Blank Pass scope. Add it to the scope and restart the app to verify the virtual identity.</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_copy">Copy report</string>
+    <string name="copied">Report copied</string>
+    <string name="report_clip_label">Blank Pass test report</string>
+</resources>
