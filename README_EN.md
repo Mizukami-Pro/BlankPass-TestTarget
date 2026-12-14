@@ -13,13 +13,21 @@ Author: **水上优择** · [Coolapk](https://www.coolapk.com/u/3814272) · [Git
 ## What it reads
 
 - Android ID
+- Secure Settings single-item URI / Bundle queries, comparing Cursor string, buffer, and blob reads
 - Manufacturer, brand, model, device, product, board, and hardware
 - Android version, SDK, security patch, Build ID, Display, and fingerprint
+- Legacy SDK string, `SDK_INT_FULL`, preview display, and `ro.build.version.sdk_full` (older systems without these fields show a read error)
 - `UUID.randomUUID()`
+- Two UUID calls inside a named identity-generation method and a 100-call ordinary UUID uniqueness check. With protection enabled, the identity probes should match and ordinary UUIDs should show `100/100`. This probe does not establish coverage of obfuscated SDKs.
 - `Build.SERIAL` and `Build.getSerial()`
 - Telephony IMEI, MEID, and DeviceId
 - Model, version, SDK, and fingerprint through `SystemProperties`
+- `SystemProperties.getInt/getLong` SDK reads and default handling for a missing property
 - OAID, VAID, AAID, and UDID from the built-in MSA test stub
+- The previously cached MSA supplier, checked again on refresh after protection is disabled
+- A local Google `AdvertisingIdClient.Info` stub to check advertising ID format; it does not include the real Google SDK or establish its end-to-end behavior
+
+The current version is 1.0.1 (2), used for module 1.0.2 regression. Launching with `--ez force_gc true` requests GC before collection to observe preference-listener lifetime; this is not a sustained stress test.
 
 ## Screenshots
 

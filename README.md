@@ -13,13 +13,21 @@
 ## 检测内容
 
 - Android ID
+- Secure Settings 的单项 URI / Bundle 查询：对比 Cursor 的 string、buffer 和 blob 返回值
 - 厂商、品牌、机型、设备代号、Product、Board、Hardware
 - Android 版本、SDK、安全补丁、Build ID、Display、Fingerprint
+- SDK 字符串、`SDK_INT_FULL`、预览版本显示及 `ro.build.version.sdk_full`（字段不存在的旧系统会显示读取错误）
 - `UUID.randomUUID()`
+- 身份生成方法内的两次 UUID 调用，以及普通随机 UUID 的 100 次唯一性检查：启用模块后，前者应返回相同虚拟身份，后者应为 `100/100`。这是具名身份入口探针，不代表所有混淆 SDK 的覆盖率。
 - `Build.SERIAL`、`Build.getSerial()`
 - Telephony IMEI、MEID、DeviceId
 - `SystemProperties` 中的机型、版本、SDK 和指纹
+- `SystemProperties.getInt/getLong` 的 SDK 查询及不存在属性的默认值检查
 - 内置 MSA OAID 测试桩提供的 OAID、VAID、AAID、UDID
+- 缓存上一次 MSA 供应器，在重新采集时检查关闭保护后是否仍返回有效值
+- 本地 Google `AdvertisingIdClient.Info` 测试桩，用于检查广告 ID 格式；不包含真实 Google SDK，也不证明其端到端行为
+
+当前版本为 1.0.1 (2)，配合模块 1.0.2 回归。可使用 `--ez force_gc true` 启动检测器，在采集前请求 GC，用于观察配置监听生命周期；这不是持续压力测试。
 
 ## 截图
 
